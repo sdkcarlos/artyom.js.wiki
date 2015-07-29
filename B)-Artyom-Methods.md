@@ -32,3 +32,11 @@ artyom.initialize({
 ```
 
 # artyom.fatality()
+
+This method stops the Artyom recognition.
+Call it when Artyom is listening and you don't want it anymore, this causes a change in "continuos" property of artyom too, So remember activate it again when you use this method.
+
+```javascript
+//If artyom is listening, then stop it.
+artyom.fatality();
+```
