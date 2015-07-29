@@ -138,4 +138,18 @@ window.onload = function(){
    } 
 }
 ```
+
+# artyom.detectErrors()
+
+If you started artyom ... and nothing but absolutely nothing happens although you have all the artyom listeners
+:( this function will try to say you the problem :+1: 
+
+```javascript
+//If artyom didn't find anything will return null.
+// otherwise will give the browser problem message.
+artyom.detectErrors(function(problem){
+     console.log(problem);
+});
+```
+
 # These articles still in edition and constantly update.
