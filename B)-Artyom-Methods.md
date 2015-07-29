@@ -57,9 +57,35 @@ msg.lang = 'en-US';
 speechSynthesis.speak(msg);
 ```
 
-You can run the above example in the console of this windows. You will note that it simply **STOPS TALKING**, then
+You can run the above example in the console of this windows. You will note that it simply **STOPS TALKING AFTER X NUMBER OF CHARACTERS**, then
 you need execute : 
 ```javascript
 speechSynthesis.cancel();
 ```
-In order of keep using  the SpeechSynthesisUtterance, otherwise when execute again that , nothing will happen till the browser restart.
+To fix the SpeechSynthesisUtterance, otherwise when execute again that , nothing will happen till the browser restart.
+
+Well, Artyom solves that problem and keeps improving this method to offer you a good alternative to speechSynthesis normal methods.
+
+Use **artyom.say("Here your text")** instead :
+
+```javascript
+//Initialize the artyom language
+artyom.initialize({
+   lang:"en-GB"
+});
+//and then talk !
+artyom.say('Extensive reading (or free reading, book flood, reading for pleasure), is a way of language learning, including foreign language learning, through large amounts of reading. As well as facilitating acquisition and learning of vocabulary, it is believed to increase motivation through positive affective benefits. Proponents such as Krashen (1989) claim that reading alone will increase encounters with unknown words, bringing learning opportunities by inferencing. The learner"s encounters with unknown words in specific contexts will allow the learner to infer and thus learn those words" meanings. While the mechanism is commonly accepted as true, its importance in language learning is disputed');
+```
+
+Super ! artyom.say() have a callback when the text has been read. For example : 
+
+```javascript
+//Initialize the artyom language
+artyom.initialize({
+   lang:"en-GB"
+});
+
+artyom.say("I'm hungry",function(){
+   alert("Artyom finished the text reading.");
+});
+```
