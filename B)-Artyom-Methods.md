@@ -12,5 +12,10 @@ These are the properties that can be changed with this function :
 * **volume** : (float) adjust the volume of the artyom voice [minValue = 0.1 - maxValue = 1]
 * **lang** : (string) This property set the language of artyom [fullSupported : es-CO, es-ES,de-DE,en-GB]
 if your language is not supported , then you can only use voice recognition but not SpeechSynthesis. Use this list to find out the code of your language : [Other Languages for speechRecognition](http://stackoverflow.com/questions/14257598/what-are-language-codes-for-voice-recognition-languages-in-chromes-implementati/14302134#14302134)
+* **mode** {### JUST TO TEST}: (string) If mode is set to "quick" , artyom will process every word that you say, this provides a quickest recognition, however this mode is not recommended when you use smart commands o long normal commands, but ... why? for example if we have the following commands in the following order
 
+   1. ["don't add reminder"]
+   2. ["add reminder"]
 
+If you say to artyom "add reminder" in quick mode; Artyom will execute the 1. instruction because he find add reminder in that command although there's other exactly command with "add reminder".
+This mode can be used if you use very simple and different commands.
