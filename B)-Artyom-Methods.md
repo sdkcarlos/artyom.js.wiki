@@ -104,6 +104,38 @@ artyom.shutUp();
 // OK :(
 ```
 
- 
+# artyom.speechSupported()
+@returns boolean
 
+Check if artyom can talk in this browser.
+
+Returns true if is supported and false if is not supported.
+
+```javascript
+window.onload = function(){
+   if(artyom.speechSupported()){
+      alert("Yes, I can talk");
+   }else{
+      alert("I have bad news about my voice ...");
+   } 
+}
+```
+
+
+# artyom.recognizingSupported()
+@returns boolean
+
+Check if artyom can listen to you in this browser.
+
+Returns true if is supported and false if is not supported.
+
+```javascript
+window.onload = function(){
+   if(artyom.recognizingSupported()){
+      alert("Yes, I can understand you");
+   }else{
+      alert("I'm not so smart, sorry.");
+   } 
+}
+```
 # These articles still in edition and constantly update.
