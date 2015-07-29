@@ -40,3 +40,26 @@ Call it when Artyom is listening and you don't want it anymore, this causes a ch
 //If artyom is listening, then stop it.
 artyom.fatality();
 ```
+
+# artyom.say()
+
+This method uses speechSynthesis if is available. You can call it whenever you want but remember initialize it before with **artyom.initialize**  method.
+
+Currently there is a problem with the original speechSynthesis API, what is that problem ? When you use the normal methods : 
+
+```javascript
+var msg = new SpeechSynthesisUtterance();
+msg.volume = 1;
+msg.rate = 1;
+msg.text = 'Extensive reading (or free reading, book flood, reading for pleasure), is a way of language learning, including foreign language learning, through large amounts of reading. As well as facilitating acquisition and learning of vocabulary, it is believed to increase motivation through positive affective benefits. Proponents such as Krashen (1989) claim that reading alone will increase encounters with unknown words, bringing learning opportunities by inferencing. The learner"s encounters with unknown words in specific contexts will allow the learner to infer and thus learn those words" meanings. While the mechanism is commonly accepted as true, its importance in language learning is disputed';
+msg.lang = 'en-US';
+
+speechSynthesis.speak(msg);
+```
+
+You can run the above example in the console of this windows. You will note that it simply **STOPS TALKING**, then
+you need execute : 
+```javascript
+speechSynthesis.cancel();
+```
+In order of keep using  the SpeechSynthesisUtterance, otherwise when execute again that , nothing will happen till the browser restart.
