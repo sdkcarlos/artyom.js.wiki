@@ -18,4 +18,26 @@ artyom.when("error",function(error){
      //}
      alert(error.message);
 });
+
+
+// When artyom listen to you
+artyom.when("Recognition",function(data){
+     //error is a object that have the following structure
+     //{
+     //  code: "artyom_listen",
+     //  message: "Artyom is listening to you."
+     //}
+     alert(data.message);
+});
+
+// When artyom do not listen to you
+artyom.when("FinishRecognition",function(data){
+     //error is a object that have the following structure
+     //{
+     //  code: "artyom_dont_listen",
+     //  message: "Artyom stop listening"
+     //}
+     alert(data.message);
+});
+
 ```
