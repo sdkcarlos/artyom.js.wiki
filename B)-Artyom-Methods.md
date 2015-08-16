@@ -152,4 +152,31 @@ artyom.detectErrors(function(problem){
 });
 ```
 
+# artyom.is.active()
+
+If you started artyom two times before, you will notice that all stop working fine ! and you need to restart your browser due to errors.
+
+Artyom give a solution to this problem, detecting when artyom is already running or not
+[Check for the artyom.when("info") in the other article, give your user a message when artyom detects automatically that it's already running]
+
+You can use this method which returns a boolean.
+
+@true if artyom is already running in the browser
+@false if artyom is not running in the browser
+
+```javascript
+ if(artyom.is.active()){
+ console.log("Artyom is running in other tab ! Artyom prevent google  chrome crash automatically");
+ }else{
+ console.log("Artyom is not running, if you initialized before artyom will start without problem !!");
+ }
+
+ //Plus use the listener when artyom is running already !
+   artyom.when("info",function(info){
+   if(info.code == "artyom_is_running_already"){
+      alert("Voice recognition will be available in the active window, here not !");//Say the user that here doesn't start because artyom is running in other tab !
+   }
+  });
+
+```
 # These articles still in edition and constantly update.
