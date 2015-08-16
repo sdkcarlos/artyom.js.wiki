@@ -40,4 +40,14 @@ artyom.when("FinishRecognition",function(data){
      alert(data.message);
 });
 
+// Other info messages
+artyom.when("info",function(data){
+     //infois a object that have the following structure
+     //{
+     //  code: "artyom_is_running_already",
+     //  message: "Artyom is already running in other window, only 1 instance of artyom is available in the browser at time"
+     //}
+     alert(data.message);
+});
+
 ```
