@@ -90,6 +90,19 @@ artyom.say("I'm hungry",function(){
 });
 ```
 
+# artyom.sayRandom()
+
+Imagine a command like "hey how are you today?".
+
+We dont want to listen "I'm ok thanks for asking" everytime that we ask something to artyom ! So use the artyom.sayRandom function to choose a sentence within an array which artyom will talk automatically
+
+```javascript
+   artyom.sayRandom([
+       "I will say this",
+       "But sometimes this",
+       "And this too ... Only one at time !"
+   ]);
+```
 # artyom.shutUp()
 
 Hey ! Tired of the long Artyom speeches ? Simply order to stop with this method ! For example : 
