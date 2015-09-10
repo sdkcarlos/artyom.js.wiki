@@ -90,6 +90,25 @@ artyom.say("I'm hungry",function(){
 });
 ```
 
+# artyom.doInstruction()
+
+You need to test a voice command but no microphone is available ? Use .doInstruction !
+
+this function will simulate exactly a voice command recognized usually by microphone. Instead give the instruction
+as first parameter and let it run !
+
+```
+
+Super ! artyom.say() have a callback when the text has been read. For example : 
+
+```javascript
+// Simulating a hello voice command !
+// This function returns a boolean <- True if the command is founded otherwise a false will be thrown
+   if(!artyom.doInstruction("Hello")){  // If the command exist it will be executed normally
+       // do something if the  command doesn' exists !
+   }
+```
+
 # artyom.sayRandom()
 
 Imagine a command like "hey how are you today?".
