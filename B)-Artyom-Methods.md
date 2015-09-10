@@ -184,6 +184,26 @@ artyom.detectErrors(function(problem){
 });
 ```
 
+# artyom.getVoices()
+
+The original getVoices method is asynchronous.
+The solution that artyom offers to this "problem" is simple and you don't have to do anything.
+
+At the start of artyom.js file if speech is supported, the voices will be loaded. That will give some time till they're ready.
+
+That's the reason of the recommendation : "Include artyom.js file in the <header></header>"
+Then an synchronous method will be available :+1:  **artyom.getVoices();**
+
+
+```javascript
+    var voices = artyom.getVoices(); // Synchronous method !
+           
+    for(var i = 0;i < voices.length;i++){
+         var voice = voices[i];
+         console.log(voice); // This object contains information about the vendor voice.
+    }
+```
+
 # artyom.is.active() # DEPRECATED
 
 If you started artyom two times before, you will notice that all stop working fine ! and you need to restart your browser due to errors.
