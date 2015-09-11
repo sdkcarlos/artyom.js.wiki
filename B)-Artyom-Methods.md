@@ -89,6 +89,21 @@ artyom.say("I'm hungry",function(){
    alert("Artyom finished the text reading.");
 });
 ```
+# artyom.getAvailableCommands()
+
+This function will return an array with all the available commands till the moment is executed.
+
+It will return an object like : 
+
+```javascript
+
+  {
+     description : "When you say hello, artyom will say whatsup !!!",
+     indexes:["Hello"],
+     smart:false // False or True according to the command
+  }
+
+```
 
 # artyom.doInstruction()
 
