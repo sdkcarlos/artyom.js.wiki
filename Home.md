@@ -1,2 +1,2 @@
 DO NOT FOLLOW THIS DOCUMENTATION
-# [Visit the official documentation instead !](https://sdkcarlos.gitbooks.io/artyom/content/index.html)
+# [Visit the official documentation instead !](http://ourcodeworld.com/projects/projects-documentation/1/list/artyom-js)
